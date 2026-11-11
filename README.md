@@ -6,7 +6,7 @@
 
 Tema Blogger (XML) yang dirancang khusus untuk website perpustakaan sekolah. Tema ini difokuskan untuk memudahkan sekolah dalam menampilkan katalog buku, informasi fasilitas perpustakaan, kegiatan literasi, dan pengumuman secara profesional dan modern.
 
-👁️ **[Lihat Live Demo](https://demoperpustakaansekolah.blogspot.com/)**
+👁️ **[Lihat Live Demo](https://www.simplelibrary.muhalfinramadhan.web.id/)**
 
 ---
 
